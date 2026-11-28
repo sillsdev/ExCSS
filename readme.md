@@ -4,11 +4,9 @@ ExCSS (Pronoundec Excess) is a CSS 2.1 and CSS 3 parser for .NET.
 
 The goal of ExCSS is to make it easy to read and parse stylesheets into a friendly object model with full LINQ support.
 
-## Version 2.0
+## Why this old fork?
 
-Version 2 has been rewritten from the ground up!  Unlike v1 which used Coco/r to generate a lexer and parser, version 2 is
-written entirely by hand.  This gives the new parser an incredibly fine grained level of detail when parsing some of the more
-unusual edge cases for CSS 3 selectors.
+We are using this package in FieldWorks to programmatically generate valid CSS rules. We contributed several bugfixes but they were not accepted into the project before they changed their API and moved to version 3. This is working fine for us so the update did not seem worth the cost.
 
 ## NuGet
 
